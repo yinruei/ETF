@@ -1,0 +1,720 @@
+{
+  "etf": "00981A",
+  "title": "00981A 統一台股增長主動式",
+  "date": "2026-12-18",
+  "dates": [
+    "2026-12-18",
+    "2026-12-17",
+    "2026-12-16",
+    "2026-12-14",
+    "2026-12-11",
+    "2026-12-10",
+    "2026-12-09",
+    "2026-12-08",
+    "2026-12-07",
+    "2026-12-04",
+    "2026-12-03",
+    "2026-12-02",
+    "2026-12-01",
+    "2026-11-30",
+    "2026-11-27",
+    "2026-11-26",
+    "2026-11-25",
+    "2026-11-24",
+    "2026-11-23",
+    "2026-11-20",
+    "2026-11-19",
+    "2026-11-18",
+    "2026-11-17",
+    "2026-11-16",
+    "2026-11-13",
+    "2026-11-12",
+    "2026-11-11",
+    "2026-11-10",
+    "2026-11-09",
+    "2026-11-06",
+    "2026-11-05",
+    "2026-11-04",
+    "2026-11-03",
+    "2026-11-02",
+    "2026-10-30",
+    "2026-10-29",
+    "2026-10-28",
+    "2026-10-27",
+    "2026-10-22",
+    "2026-10-21",
+    "2026-10-20",
+    "2026-10-19",
+    "2026-10-16",
+    "2026-10-15",
+    "2026-10-14",
+    "2026-10-13",
+    "2026-10-12",
+    "2026-10-08",
+    "2026-10-07",
+    "2026-10-06",
+    "2026-10-05",
+    "2026-10-02",
+    "2026-10-01",
+    "2026-09-30",
+    "2026-09-29",
+    "2026-09-24",
+    "2026-09-23",
+    "2026-09-22",
+    "2026-09-21",
+    "2026-09-18"
+  ],
+  "premium": {
+    "最新市價": {
+      "value": "20.75",
+      "note": "2026-12-18 收盤"
+    },
+    "最新淨值 NAV": {
+      "value": "20.8800",
+      "note": "2026-12-18 投信公布"
+    },
+    "溢價 / 折價": {
+      "value": "-0.62%",
+      "note": "依 2026-12-18 淨值與收盤同日計"
+    }
+  },
+  "performance": [
+    {
+      "label": "成立以來",
+      "value": "+107.50%"
+    },
+    {
+      "label": "今年以來 (YTD)",
+      "value": "+23.59%"
+    },
+    {
+      "label": "近 1 年",
+      "value": "+32.00%"
+    },
+    {
+      "label": "近 6 個月",
+      "value": "-32.80%"
+    },
+    {
+      "label": "近 3 個月",
+      "value": "-26.76%"
+    },
+    {
+      "label": "近 1 個月",
+      "value": "+2.57%"
+    }
+  ],
+  "totalMarketValueText": "2,364.42 億",
+  "counts": {
+    "increase": 2,
+    "new": 0,
+    "decrease": 2,
+    "removed": 0,
+    "all": 50
+  },
+  "changes": {
+    "increase": [
+      {
+        "type": "increase",
+        "typeLabel": "加碼",
+        "code": "3533",
+        "name": "嘉澤端子工業",
+        "previousSharesText": "519,000",
+        "previousShares": 519000,
+        "currentSharesText": "667,000",
+        "currentShares": 667000,
+        "changeText": "+148 張",
+        "changeLots": 148,
+        "estimatedPriceText": "1,770.00",
+        "estimatedPrice": 1770,
+        "marketValueText": "11.81 億",
+        "currentWeightText": "0.47%",
+        "currentWeight": 0.47,
+        "currentMarketValueYi": 11.81,
+        "currentHoldingShares": 667000,
+        "previousWeight": 0.35,
+        "previousWeightText": "0.35%",
+        "weightDelta": 0.12,
+        "weightDeltaText": "+0.12%"
+      },
+      {
+        "type": "increase",
+        "typeLabel": "加碼",
+        "code": "6669",
+        "name": "緯穎科技服務",
+        "previousSharesText": "2,605,561",
+        "previousShares": 2605561,
+        "currentSharesText": "3,574,561",
+        "currentShares": 3574561,
+        "changeText": "+969 張",
+        "changeLots": 969,
+        "estimatedPriceText": "1,600.00",
+        "estimatedPrice": 1600,
+        "marketValueText": "57.19 億",
+        "currentWeightText": "2.26%",
+        "currentWeight": 2.26,
+        "currentMarketValueYi": 57.19,
+        "currentHoldingShares": 3574561,
+        "previousWeight": 1.59,
+        "previousWeightText": "1.59%",
+        "weightDelta": 0.67,
+        "weightDeltaText": "+0.67%"
+      }
+    ],
+    "new": [],
+    "decrease": [
+      {
+        "type": "decrease",
+        "typeLabel": "減碼",
+        "code": "3189",
+        "name": "景碩科技",
+        "previousSharesText": "3,939,000",
+        "previousShares": 3939000,
+        "currentSharesText": "1,000",
+        "currentShares": 1000,
+        "changeText": "-3,938 張",
+        "changeLots": -3938,
+        "estimatedPriceText": "",
+        "estimatedPrice": null,
+        "marketValueText": "0.00 億",
+        "currentWeightText": "0.00%",
+        "currentWeight": 0,
+        "currentMarketValueYi": 0,
+        "currentHoldingShares": 1000,
+        "previousWeight": 0.69,
+        "previousWeightText": "0.69%",
+        "weightDelta": -0.69,
+        "weightDeltaText": "-0.69%"
+      },
+      {
+        "type": "decrease",
+        "typeLabel": "減碼",
+        "code": "3264",
+        "name": "欣銓科技",
+        "previousSharesText": "5,027,000",
+        "previousShares": 5027000,
+        "currentSharesText": "3,460,000",
+        "currentShares": 3460000,
+        "changeText": "-1,567 張",
+        "changeLots": -1567,
+        "estimatedPriceText": "",
+        "estimatedPrice": null,
+        "marketValueText": "5.10 億",
+        "currentWeightText": "0.20%",
+        "currentWeight": 0.2,
+        "currentMarketValueYi": 5.1,
+        "currentHoldingShares": 3460000,
+        "previousWeight": 0.3,
+        "previousWeightText": "0.30%",
+        "weightDelta": -0.1,
+        "weightDeltaText": "-0.10%"
+      }
+    ],
+    "removed": []
+  },
+  "holdings": [
+    {
+      "code": "2330",
+      "name": "台積電",
+      "sharesText": "20,216,000",
+      "shares": 20216000,
+      "weightText": "17.01%",
+      "weight": 17.01,
+      "marketValueText": "429.59",
+      "marketValueYi": 429.59
+    },
+    {
+      "code": "2383",
+      "name": "台光電",
+      "sharesText": "5,432,000",
+      "shares": 5432000,
+      "weightText": "8.13%",
+      "weight": 8.13,
+      "marketValueText": "205.33",
+      "marketValueYi": 205.33
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐科技",
+      "sharesText": "7,732,000",
+      "shares": 7732000,
+      "weightText": "7.67%",
+      "weight": 7.67,
+      "marketValueText": "193.69",
+      "marketValueYi": 193.69
+    },
+    {
+      "code": "2454",
+      "name": "聯發科技",
+      "sharesText": "4,793,000",
+      "shares": 4793000,
+      "weightText": "6.89%",
+      "weight": 6.89,
+      "marketValueText": "173.99",
+      "marketValueYi": 173.99
+    },
+    {
+      "code": "2345",
+      "name": "智邦科技",
+      "sharesText": "8,443,000",
+      "shares": 8443000,
+      "weightText": "6.15%",
+      "weight": 6.15,
+      "marketValueText": "155.35",
+      "marketValueYi": 155.35
+    },
+    {
+      "code": "3653",
+      "name": "健策",
+      "sharesText": "2,689,000",
+      "shares": 2689000,
+      "weightText": "5.78%",
+      "weight": 5.78,
+      "marketValueText": "145.88",
+      "marketValueYi": 145.88
+    },
+    {
+      "code": "3711",
+      "name": "日月光投資控股",
+      "sharesText": "27,417,000",
+      "shares": 27417000,
+      "weightText": "5.71%",
+      "weight": 5.71,
+      "marketValueText": "144.21",
+      "marketValueYi": 144.21
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "sharesText": "20,843,000",
+      "shares": 20843000,
+      "weightText": "5.22%",
+      "weight": 5.22,
+      "marketValueText": "131.94",
+      "marketValueYi": 131.94
+    },
+    {
+      "code": "6223",
+      "name": "旺矽科技",
+      "sharesText": "2,813,000",
+      "shares": 2813000,
+      "weightText": "4.17%",
+      "weight": 4.17,
+      "marketValueText": "105.35",
+      "marketValueYi": 105.35
+    },
+    {
+      "code": "3443",
+      "name": "創意",
+      "sharesText": "1,288,000",
+      "shares": 1288000,
+      "weightText": "3.45%",
+      "weight": 3.45,
+      "marketValueText": "87.07",
+      "marketValueYi": 87.07
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "sharesText": "8,106,000",
+      "shares": 8106000,
+      "weightText": "3.37%",
+      "weight": 3.37,
+      "marketValueText": "85.11",
+      "marketValueYi": 85.11
+    },
+    {
+      "code": "2327",
+      "name": "國巨*",
+      "sharesText": "23,519,000",
+      "shares": 23519000,
+      "weightText": "3.23%",
+      "weight": 3.23,
+      "marketValueText": "81.49",
+      "marketValueYi": 81.49
+    },
+    {
+      "code": "2368",
+      "name": "金像電",
+      "sharesText": "9,220,000",
+      "shares": 9220000,
+      "weightText": "2.48%",
+      "weight": 2.48,
+      "marketValueText": "62.70",
+      "marketValueYi": 62.7
+    },
+    {
+      "code": "3665",
+      "name": "貿聯-KY",
+      "sharesText": "4,539,848",
+      "shares": 4539848,
+      "weightText": "2.40%",
+      "weight": 2.4,
+      "marketValueText": "60.61",
+      "marketValueYi": 60.61
+    },
+    {
+      "code": "6669",
+      "name": "緯穎科技服務",
+      "sharesText": "3,574,561",
+      "shares": 3574561,
+      "weightText": "2.26%",
+      "weight": 2.26,
+      "marketValueText": "57.19",
+      "marketValueYi": 57.19
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "sharesText": "60,392,000",
+      "shares": 60392000,
+      "weightText": "2.06%",
+      "weight": 2.06,
+      "marketValueText": "51.94",
+      "marketValueYi": 51.94
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "sharesText": "7,342,000",
+      "shares": 7342000,
+      "weightText": "1.67%",
+      "weight": 1.67,
+      "marketValueText": "42.29",
+      "marketValueYi": 42.29
+    },
+    {
+      "code": "6805",
+      "name": "富世達",
+      "sharesText": "1,877,000",
+      "shares": 1877000,
+      "weightText": "1.03%",
+      "weight": 1.03,
+      "marketValueText": "25.90",
+      "marketValueYi": 25.9
+    },
+    {
+      "code": "5274",
+      "name": "信驊科技",
+      "sharesText": "206,900",
+      "shares": 206900,
+      "weightText": "1.02%",
+      "weight": 1.02,
+      "marketValueText": "25.74",
+      "marketValueYi": 25.74
+    },
+    {
+      "code": "2449",
+      "name": "京元電子",
+      "sharesText": "7,956,450",
+      "shares": 7956450,
+      "weightText": "0.54%",
+      "weight": 0.54,
+      "marketValueText": "13.61",
+      "marketValueYi": 13.61
+    },
+    {
+      "code": "8996",
+      "name": "高力熱處理工業",
+      "sharesText": "981,000",
+      "shares": 981000,
+      "weightText": "0.53%",
+      "weight": 0.53,
+      "marketValueText": "13.34",
+      "marketValueYi": 13.34
+    },
+    {
+      "code": "3533",
+      "name": "嘉澤端子工業",
+      "sharesText": "667,000",
+      "shares": 667000,
+      "weightText": "0.47%",
+      "weight": 0.47,
+      "marketValueText": "11.81",
+      "marketValueYi": 11.81
+    },
+    {
+      "code": "2317",
+      "name": "鴻海精密工業",
+      "sharesText": "4,637,000",
+      "shares": 4637000,
+      "weightText": "0.41%",
+      "weight": 0.41,
+      "marketValueText": "10.32",
+      "marketValueYi": 10.32
+    },
+    {
+      "code": "6510",
+      "name": "精測",
+      "sharesText": "482,000",
+      "shares": 482000,
+      "weightText": "0.38%",
+      "weight": 0.38,
+      "marketValueText": "9.71",
+      "marketValueYi": 9.71
+    },
+    {
+      "code": "6271",
+      "name": "同欣電",
+      "sharesText": "3,510,000",
+      "shares": 3510000,
+      "weightText": "0.28%",
+      "weight": 0.28,
+      "marketValueText": "7.11",
+      "marketValueYi": 7.11
+    },
+    {
+      "code": "2618",
+      "name": "長榮航",
+      "sharesText": "13,951,000",
+      "shares": 13951000,
+      "weightText": "0.25%",
+      "weight": 0.25,
+      "marketValueText": "6.28",
+      "marketValueYi": 6.28
+    },
+    {
+      "code": "3264",
+      "name": "欣銓科技",
+      "sharesText": "3,460,000",
+      "shares": 3460000,
+      "weightText": "0.20%",
+      "weight": 0.2,
+      "marketValueText": "5.10",
+      "marketValueYi": 5.1
+    },
+    {
+      "code": "2891",
+      "name": "中國信託金融控股",
+      "sharesText": "9,355,000",
+      "shares": 9355000,
+      "weightText": "0.20%",
+      "weight": 0.2,
+      "marketValueText": "4.94",
+      "marketValueYi": 4.94
+    },
+    {
+      "code": "6278",
+      "name": "台表科",
+      "sharesText": "2,332,000",
+      "shares": 2332000,
+      "weightText": "0.16%",
+      "weight": 0.16,
+      "marketValueText": "4.01",
+      "marketValueYi": 4.01
+    },
+    {
+      "code": "6191",
+      "name": "精成科",
+      "sharesText": "3,921,000",
+      "shares": 3921000,
+      "weightText": "0.11%",
+      "weight": 0.11,
+      "marketValueText": "2.83",
+      "marketValueYi": 2.83
+    },
+    {
+      "code": "6515",
+      "name": "穎崴科技",
+      "sharesText": "69,000",
+      "shares": 69000,
+      "weightText": "0.08%",
+      "weight": 0.08,
+      "marketValueText": "2.14",
+      "marketValueYi": 2.14
+    },
+    {
+      "code": "8358",
+      "name": "金居",
+      "sharesText": "654,000",
+      "shares": 654000,
+      "weightText": "0.07%",
+      "weight": 0.07,
+      "marketValueText": "1.70",
+      "marketValueYi": 1.7
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "sharesText": "444,000",
+      "shares": 444000,
+      "weightText": "0.05%",
+      "weight": 0.05,
+      "marketValueText": "1.20",
+      "marketValueYi": 1.2
+    },
+    {
+      "code": "2301",
+      "name": "光寶科技",
+      "sharesText": "592,000",
+      "shares": 592000,
+      "weightText": "0.05%",
+      "weight": 0.05,
+      "marketValueText": "1.25",
+      "marketValueYi": 1.25
+    },
+    {
+      "code": "2002",
+      "name": "中鋼",
+      "sharesText": "5,163,000",
+      "shares": 5163000,
+      "weightText": "0.04%",
+      "weight": 0.04,
+      "marketValueText": "0.90",
+      "marketValueYi": 0.9
+    },
+    {
+      "code": "2313",
+      "name": "華通",
+      "sharesText": "501,000",
+      "shares": 501000,
+      "weightText": "0.04%",
+      "weight": 0.04,
+      "marketValueText": "0.94",
+      "marketValueYi": 0.94
+    },
+    {
+      "code": "1590",
+      "name": "亞德客-KY",
+      "sharesText": "78,000",
+      "shares": 78000,
+      "weightText": "0.03%",
+      "weight": 0.03,
+      "marketValueText": "0.79",
+      "marketValueYi": 0.79
+    },
+    {
+      "code": "6187",
+      "name": "萬潤",
+      "sharesText": "121,000",
+      "shares": 121000,
+      "weightText": "0.03%",
+      "weight": 0.03,
+      "marketValueText": "0.86",
+      "marketValueYi": 0.86
+    },
+    {
+      "code": "4551",
+      "name": "智伸科",
+      "sharesText": "140,000",
+      "shares": 140000,
+      "weightText": "0.01%",
+      "weight": 0.01,
+      "marketValueText": "0.18",
+      "marketValueYi": 0.18
+    },
+    {
+      "code": "1560",
+      "name": "中砂",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.01",
+      "marketValueYi": 0.01
+    },
+    {
+      "code": "3189",
+      "name": "景碩科技",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "4958",
+      "name": "臻鼎-KY",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "2382",
+      "name": "廣達電腦",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "2408",
+      "name": "南亞科技",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "2637",
+      "name": "慧洋-KY",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "3231",
+      "name": "緯創資通",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "2360",
+      "name": "致茂電子",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.01",
+      "marketValueYi": 0.01
+    },
+    {
+      "code": "1802",
+      "name": "台玻",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "5347",
+      "name": "世界先進",
+      "sharesText": "1,000",
+      "shares": 1000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    },
+    {
+      "code": "2481",
+      "name": "強茂",
+      "sharesText": "5,000",
+      "shares": 5000,
+      "weightText": "0.00%",
+      "weight": 0,
+      "marketValueText": "0.00",
+      "marketValueYi": 0
+    }
+  ],
+  "source": "https://zdsetf.com/etf/00981A?on=2026-12-18",
+  "fetchedAt": "2026-12-19T16:00:04.456Z",
+  "previousDate": "2026-12-17"
+}
